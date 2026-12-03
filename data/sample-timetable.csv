@@ -1,0 +1,11 @@
+course_id,course_name,building_id,start_time,end_time,days
+CS101,Intro Programming,ENG,09:00,10:00,MonTueWedThuFri
+MATH201,Calculus II,SCI,10:30,11:30,MonTueWedThuFri
+PHYS110,Physics Lab,SCI,13:00,14:30,MonWedFri
+ENG150,Composition,LIB,11:00,12:00,TueThu
+HIST210,World History,ADM,14:00,15:00,MonWedFri
+BIO120,Biology,SCI,15:30,16:30,TueThu
+CHEM101,Chemistry,ENG,08:00,09:00,MonWedFri
+ART100,Studio Art,SOC,16:00,17:00,TueThu
+STAT200,Statistics,LIB,12:00,13:00,MonWedFri
+PSYC101,Psychology,ADM,09:30,10:30,TueThu
