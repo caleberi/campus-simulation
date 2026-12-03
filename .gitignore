@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+web/node_modules/
+*.exe
+/campus-server
+/tmp/
+.DS_Store
+.env
+*.log

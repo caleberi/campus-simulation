@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, 0] },
+      "properties": { "id": "DORM", "type": "building", "name": "Dormitory", "locationType": "dorm" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [40, 10] },
+      "properties": { "id": "CAF", "type": "building", "name": "Cafeteria", "locationType": "cafe" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80, 0] },
+      "properties": { "id": "LIB", "type": "building", "name": "Library", "locationType": "academic" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80, 50] },
+      "properties": { "id": "ENG", "type": "building", "name": "Engineering", "locationType": "academic" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [40, 60] },
+      "properties": { "id": "SCI", "type": "building", "name": "Science Hall", "locationType": "academic" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, 50] },
+      "properties": { "id": "ADM", "type": "building", "name": "Admin", "locationType": "academic" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [20, 30] },
+      "properties": { "id": "SOC", "type": "building", "name": "Student Union", "locationType": "social" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [20, 10] },
+      "properties": { "id": "I1", "type": "intersection", "name": "Quad West" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [40, 30] },
+      "properties": { "id": "I2", "type": "intersection", "name": "Quad Center" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [60, 10] },
+      "properties": { "id": "I3", "type": "intersection", "name": "Quad East" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [60, 50] },
+      "properties": { "id": "I4", "type": "intersection", "name": "North Walk" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[0, 0], [20, 10]] },
+      "properties": { "id": "E1", "weight": 22 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[20, 10], [40, 10]] },
+      "properties": { "id": "E2", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[40, 10], [60, 10]] },
+      "properties": { "id": "E3", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[60, 10], [80, 0]] },
+      "properties": { "id": "E4", "weight": 22 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[20, 10], [20, 30]] },
+      "properties": { "id": "E5", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[20, 30], [40, 30]] },
+      "properties": { "id": "E6", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[40, 10], [40, 30]] },
+      "properties": { "id": "E7", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[40, 30], [60, 10]] },
+      "properties": { "id": "E8", "weight": 28 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[40, 30], [60, 50]] },
+      "properties": { "id": "E9", "weight": 28 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[60, 10], [60, 50]] },
+      "properties": { "id": "E10", "weight": 40 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[60, 50], [80, 50]] },
+      "properties": { "id": "E11", "weight": 20 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[60, 50], [40, 60]] },
+      "properties": { "id": "E12", "weight": 22 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[20, 30], [0, 50]] },
+      "properties": { "id": "E13", "weight": 28 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[0, 50], [40, 60]] },
+      "properties": { "id": "E14", "weight": 42 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "LineString", "coordinates": [[80, 0], [80, 50]] },
+      "properties": { "id": "E15", "weight": 50 }
+    }
+  ]
+}
